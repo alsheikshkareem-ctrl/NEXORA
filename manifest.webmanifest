@@ -1,0 +1,11 @@
+{
+  "name": "NEXORA Command Center",
+  "short_name": "NEXORA",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "description": "مركز القيادة الذكي لحياتك ومشاريعك"
+}
